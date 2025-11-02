@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Batismo 2025 — Instituto Médio Politécnico Alda Lara</title>
+  <meta name="description" content="Batismo 2025 — Instituto Médio Politécnico Alda Lara. Compre sua fita (Área Normal 2.500 Kz / Área VIP 5.000 Kz). Evento: 06/12/2025 às 15h." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7fbff;
+      --blue:#0b6fb8;
+      --accent:#d4af37; /* dourado */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --radius:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#fbfeff 0%,#f2f9ff 100%);
+      color:#0b2540;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--blue),#4aa0e8);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px
+    }
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--blue);text-decoration:none;font-weight:600}
+    .btn-primary{
+      background:var(--accent);border:none;padding:10px 16px;border-radius:10px;color:#072035;font-weight:700;cursor:pointer;
+      box-shadow:0 6px 18px rgba(13,45,76,0.08)
+    }
+
+    /* Hero */
+    .hero{
+      background:linear-gradient(90deg, rgba(11,111,184,0.06), rgba(212,175,55,0.03));
+      border-radius:16px;padding:36px;margin-top:12px;display:flex;gap:30px;align-items:center;
+      box-shadow:0 8px 30px rgba(8,45,76,0.05)
+    }
+    .hero .left{flex:1}
+    .hero h1{margin:0;font-size:28px;color:var(--blue)}
+    .hero p{color:var(--muted);margin:12px 0 20px}
+    .hero .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .hero .big-cta{background:var(--blue);color:white;padding:12px 18px;border-radius:10px;border:none;font-weight:700;cursor:pointer}
+    .hero .secondary{background:white;border:1px solid rgba(11,111,184,0.12);padding:10px 14px;border-radius:10px;cursor:pointer}
+    .hero .info-card{margin-top:14px;padding:12px;background:rgba(11,111,184,0.03);border-radius:10px;display:inline-block;color:var(--blue);font-weight:600}
+
+    .hero .right{width:320px;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#fff,#f9fbff);padding:12px;box-shadow:0 6px 18px rgba(13,45,76,0.04)}
+    .ticket-preview{display:flex;align-items:center;gap:12px}
+    .ribbon{width:64px;height:64px;border-radius:10px;background:linear-gradient(180deg,var(--accent),#c5942d);display:flex;align-items:center;justify-content:center;color:#072035;font-weight:700}
+    .ticket-details p{margin:0;font-weight:700;color:var(--blue)}
+    .ticket-details small{display:block;color:var(--muted);margin-top:4px}
+
+    /* Sections */
+    section{margin-top:28px;padding:22px;background:transparent}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(11,45,76,0.04)}
+    .grid{display:grid;gap:18px}
+    .grid-2{grid-template-columns:1fr 380px}
+    .prices{display:flex;gap:12px;flex-wrap:wrap}
+    .price-card{flex:1;min-width:180px;padding:14px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid rgba(11,111,184,0.06)}
+    .price-card h3{margin:0;color:var(--blue)}
+    .price-value{font-size:20px;font-weight:800;color:var(--accent);margin-top:8px}
+
+    .gallery{display:flex;gap:12px;flex-wrap:wrap}
+    .gallery img{width:calc(33.333% - 8px);border-radius:10px;object-fit:cover;height:120px}
+
+    .testimonials{display:flex;flex-direction:column;gap:12px}
+    .quote{background:linear-gradient(180deg,#fff,#fbfbff);padding:14px;border-radius:10px;border-left:4px solid var(--accent)}
+
+    /* Footer */
+    footer{margin-top:36px;padding:20px 0;border-top:1px solid rgba(11,111,184,0.06);color:var(--muted);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+    footer a{color:var(--blue);text-decoration:none;font-weight:700}
+
+    /* Modal */
+    .modal-backdrop{position:fixed;inset:0;background:rgba(2,10,20,0.45);display:none;align-items:center;justify-content:center;padding:18px;z-index:60}
+    .modal{width:100%;max-width:520px;background:white;border-radius:12px;padding:18px;box-shadow:0 20px 60px rgba(2,10,20,0.4)}
+    .modal h2{margin:0 0 10px}
+    .form-row{display:flex;gap:8px}
+    .field{display:flex;flex-direction:column;margin-bottom:10px}
+    .field label{font-size:13px;color:var(--muted);margin-bottom:6px}
+    .field input, .field select{padding:10px;border-radius:8px;border:1px solid rgba(11,111,184,0.08);outline:none}
+    .actions{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+    .btn-ghost{background:transparent;border:1px solid rgba(11,111,184,0.08);padding:10px 12px;border-radius:8px;cursor:pointer}
+
+    /* Responsive */
+    @media(max-width:880px){
+      .grid-2{grid-template-columns:1fr}
+      .hero{flex-direction:column}
+      .hero .right{width:100%}
+      .gallery img{width:calc(50% - 8px);height:100px}
+      nav{display:none}
+    }
+    @media(max-width:520px){
+      .gallery img{width:100%;height:150px}
+    }
+
+    /* small helper */
+    .muted{color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">Alda</div>
+        <div>
+          <div style="font-weight:700;color:var(--blue)">Instituto Médio Politécnico Alda Lara</div>
+          <div style="font-size:13px;color:var(--muted)">Batismo 2025 — 06/12/2025 • 15h</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#fitas">Fitas</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+        <button class="btn-primary" onclick="openBuyModal()">🎀 Compre Sua Fita</button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main class="hero card" role="main" aria-labelledby="hero-title">
+      <div class="left">
+        <h1 id="hero-title">Batismo 2025 – Instituto Médio Politécnico Alda Lara</h1>
+        <p>Um momento inesquecível de união, orgulho e celebração dos nossos alunos. Garanta já a sua fita e venha festejar com a gente!</p>
+
+        <div class="cta-row">
+          <button class="big-cta" onclick="openBuyModal()">Garanta sua fita</button>
+          <button class="secondary" onclick="document.getElementById('sobre').scrollIntoView({behavior:'smooth'})">Saiba mais</button>
+        </div>
+
+        <div class="info-card" style="margin-top:14px">
+          <strong>Data:</strong> 06/12/2025 • <strong>Horário:</strong> 15h
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="ticket-preview">
+          <div class="ribbon">🎀</div>
+          <div class="ticket-details">
+            <p>Fitas da Celebração</p>
+            <small>Área Normal: 2.500 Kz • Área VIP: 5.000 Kz</small>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="muted">As fitas são símbolo de pertencimento e lembrança desse dia especial. Selecione sua área e finalize sua reserva.</div>
+
+        <div style="display:flex;gap:8px;margin-top:14px">
+          <button class="btn-primary" style="flex:1" onclick="openBuyModal()">Comprar agora</button>
+          <button class="btn-ghost" onclick="document.getElementById('galeria').scrollIntoView({behavior:'smooth'})">Ver galeria</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="container card" aria-labelledby="sobre-title">
+      <div style="display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <h2 id="sobre-title">Sobre o Batismo dos Alunos</h2>
+          <p class="muted">O Batismo dos Alunos do Instituto Alda Lara é uma tradição estudantil que celebra o encerramento de um ciclo, a amizade e as conquistas da turma. É um momento de integração, alegria e memória — perfeito para reunir alunos, familiares e convidados.</p>
+
+          <ul style="color:var(--muted);margin-top:12px">
+            <li><strong>Data:</strong> 06 de dezembro de 2025</li>
+            <li><strong>Horário:</strong> 15h</li>
+            <li><strong>Local:</strong> Instituto Médio Politécnico Alda Lara</li>
+          </ul>
+        </div>
+
+        <div style="width:360px">
+          <div class="card" style="padding:12px">
+            <h3 style="margin:0 0 8px">Por que comprar a fita?</h3>
+            <p class="muted" style="margin:0">A fita é uma lembrança física do evento e garante seu lugar em áreas específicas. Além de marcar presença, você apoia a organização e a celebração dos alunos.</p>
+            <div style="margin-top:12px">
+              <button class="big-cta" style="width:100%" onclick="openBuyModal()">Comprar Fita</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FITAS / PREÇOS -->
+    <section id="fitas" class="card">
+      <h2>As Fitas da Celebração</h2>
+      <p class="muted">Escolha a sua área. Cada fita é uma lembrança do Batismo 2025 e garante acesso ao setor correspondente no dia do evento.</p>
+
+      <div class="prices" style="margin-top:12px">
+        <div class="price-card">
+          <h3>Área Normal</h3>
+          <div class="price-value">2.500 Kz</div>
+          <div class="muted" style="margin-top:8px">Acesso à área padrão. Ótima visão e ambiente festivo.</div>
+          <div style="margin-top:12px">
+            <button class="secondary" onclick="openBuyModal('normal')">Comprar Área Normal</button>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <h3>Área VIP</h3>
+          <div class="price-value">5.000 Kz</div>
+          <div class="muted" style="margin-top:8px">Assentos preferenciais e espaço reservado para convidados especiais.</div>
+          <div style="margin-top:12px">
+            <button class="secondary" onclick="openBuyModal('vip')">Comprar Área VIP</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="card">
+      <h2>Galeria</h2>
+      <p class="muted">Fotos e momentos que inspiram. (Substitua as imagens abaixo pelas fotos do instituto/eventos anteriores.)</p>
+      <div class="gallery" style="margin-top:12px">
+        <!-- Placeholder images: substitua pelas suas -->
+        <img src="https://images.unsplash.com/photo-1523475496153-3d6ccf7b4f64?w=800&q=60&auto=format&fit=crop" alt="Estudantes celebrando">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=60&auto=format&fit=crop" alt="Turma do instituto">
+        <img src="https://images.unsplash.com/photo-1512070679279-c0c8b5399e1f?w=800&q=60&auto=format&fit=crop" alt="Celebração estudantil">
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="card">
+      <h2>Depoimentos</h2>
+      <div class="testimonials" style="margin-top:12px">
+        <div class="quote">
+          “O Batismo é um marco na vida da turma — festa, emoção e muitas memórias.” — Comissão de Alunos 2025
+        </div>
+        <div class="quote">
+          “A fita é a lembrança física de um dia que vamos guardar para sempre.” — Organização do Evento
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="card" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>
+        <h2 style="margin:0">Não fique de fora</h2>
+        <p class="muted" style="margin:6px 0 0">Adquira sua fita e garanta sua participação em um dos dias mais especiais do Instituto Alda Lara.</p>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="big-cta" onclick="openBuyModal()">🎀 Comprar Minha Fita</button>
+        <button class="btn-ghost" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">Contato</button>
+      </div>
+    </section>
+
+    <!-- CONTATO / RODAPÉ -->
+    <footer id="contato">
+      <div>
+        <div style="font-weight:700">Instituto Médio Politécnico Alda Lara</div>
+        <div class="muted" style="margin-top:6px">Evento: 06/12/2025 • 15h</div>
+        <div class="muted" style="margin-top:6px">Local: Instituto Médio Politécnico Alda Lara</div>
+      </div>
+
+      <div style="text-align:right">
+        <div style="font-weight:700">Precisa de ajuda com o site?</div>
+        <div class="muted">Digitalis Marketing — Edivaldo </div>
+        <a href="tel:+244 952096624">Edivaldo - (244) 952096624</a>
+        <div class="muted" style="margin-top:6px;font-size:13px">Site criado por Edivaldo Manuel Gomes Mussunda • https://sites.edivaldomussunda4-ops.github.io/Batismo-2025-Instituto-M-dio-Polit-cnico-Alda-Lara/</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal Compra -->
+  <div id="modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal card" role="document" aria-labelledby="modal-title">
+      <h2 id="modal-title">Comprar Fita</h2>
+
+      <form id="buyForm" onsubmit="return handleBuy(event)">
+        <div class="field">
+          <label for="name">Nome completo</label>
+          <input id="name" name="name" required placeholder="Ex.: Maria Silva">
+        </div>
+
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required placeholder="exemplo@email.com">
+        </div>
+
+        <div class="form-row" style="margin-bottom:10px">
+          <div class="field" style="flex:1">
+            <label for="phone">Telefone</label>
+            <input id="phone" name="phone" required placeholder="+244 9XX XXX XXX">
+          </div>
+          <div class="field" style="width:150px">
+            <label for="qty">Quantidade</label>
+            <select id="qty" name="qty" required>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="type">Tipo de Fita</label>
+          <select id="type" name="type" required>
+            <option value="normal">Área Normal — 2.500 Kz</option>
+            <option value="vip">Área VIP — 5.000 Kz</option>
+          </select>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+          <div class="muted">Total: <strong id="totalDisplay">2.500 Kz</strong></div>
+          <div class="actions">
+            <button type="button" class="btn-ghost" onclick="closeModal()">Cancelar</button>
+            <button type="submit" class="big-cta">Finalizar (Simular Pagamento)</button>
+          </div>
+        </div>
+      </form>
+
+      <div style="font-size:12px;color:var(--muted);margin-top:10px">Observação: este formulário simula a reserva. Para pagamentos reais, integre um gateway (pedimos para a Digitalis, se desejar).</div>
+    </div>
+  </div>
+
+  <script>
+    // Preço em Kz
+    const PRICES = { normal: 2500, vip: 5000 };
+
+    const modal = document.getElementById('modal');
+    const qtyEl = document.getElementById('qty');
+    const typeEl = document.getElementById('type');
+    const totalDisplay = document.getElementById('totalDisplay');
+
+    function openBuyModal(preselect){
+      // mostrar modal
+      modal.style.display = 'flex';
+      modal.setAttribute('aria-hidden','false');
+      // preselect tipo
+      if(preselect === 'vip') typeEl.value = 'vip';
+      else if (preselect === 'normal') typeEl.value = 'normal';
+      else typeEl.value = 'normal';
+      qtyEl.value = '1';
+      updateTotal();
+      document.getElementById('name').focus();
+    }
+    function closeModal(){
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden','true');
+    }
+
+    // Atualiza total
+    function updateTotal(){
+      const qty = parseInt(qtyEl.value,10);
+      const type = typeEl.value;
+      const per = PRICES[type] || PRICES.normal;
+      const total = per * qty;
+      // Formata com separador de milhares
+      totalDisplay.textContent = total.toLocaleString('pt-BR') + ' Kz';
+    }
+
+    qtyEl.addEventListener('change', updateTotal);
+    typeEl.addEventListener('change', updateTotal);
+
+    // Form handler que "simula" pagamento e gera recibo
+    function handleBuy(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const qty = parseInt(document.getElementById('qty').value,10);
+      const type = document.getElementById('type').value;
+      const per = PRICES[type];
+      const total = per * qty;
+
+      // Simulação de confirmação
+      const conf = confirm('Confirmar reserva de ' + qty + ' fita(s) (' + (type === 'vip' ? 'Área VIP' : 'Área Normal') + ') por ' + total.toLocaleString('pt-BR') + ' Kz?');
+      if(!conf) return false;
+
+      // Gerar recibo simples em texto e abrir em nova aba (usuário pode salvar como PDF)
+      const now = new Date();
+      const receipt = [
+        '--- RECIBO — BATISMO 2025 — INSTITUTO ALDA LARA ---',
+        '',
+        'Nome: ' + name,
+        'E-mail: ' + email,
+        'Telefone: ' + phone,
+        'Tipo de fita: ' + (type === 'vip' ? 'Área VIP' : 'Área Normal'),
+        'Quantidade: ' + qty,
+        'Valor unitário: ' + per.toLocaleString('pt-BR') + ' Kz',
+        'Total pago (simulado): ' + total.toLocaleString('pt-BR') + ' Kz',
+        '',
+        'Evento: Batismo 2025 — Instituto Médio Politécnico Alda Lara',
+        'Data: 06/12/2025 • Horário: 15h',
+        '',
+        'Recibo gerado em: ' + now.toLocaleString('pt-BR'),
+        '',
+        'Atenção: este é um comprovante gerado pelo sistema de reserva. Para pagamento real e confirmação final, proceda com o método de pagamento combinado com a organização.'
+      ].join('\\n');
+
+      const blob = new Blob([receipt], { type: 'text/plain' });
+      const url = URL.createObjectURL(blob);
+      window.open(url, '_blank');
+
+      // Fechar modal
+      closeModal();
+      alert('Reserva realizada (simulada). Abra o recibo na nova aba e salve como PDF, se desejar.');
+      return false;
+    }
+
+    // Fechar modal ao clicar fora
+    modal.addEventListener('click', (ev)=>{
+      if(ev.target === modal) closeModal();
+    });
+
+    // Inicializa valores
+    updateTotal();
+  </script>
+</body>
+</html>
